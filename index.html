@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Links</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Reset Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b0b0b; /* Warna dasar gelap */
+            color: #ffffff;
+            overflow-x: hidden; /* Hilangkan scroll samping */
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Container Partikel (Background) */
+        #particles-js {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            z-index: -1; /* Taruh di belakang */
+        }
+
+        /* Kartu Utama (Glassmorphism) */
+        .container {
+            background: rgba(255, 255, 255, 0.05); /* Transparan */
+            backdrop-filter: blur(10px); /* Efek Buram/Kaca */
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 30px;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Foto Profil */
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 15px;
+        }
+
+        /* Nama & Bio */
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        p {
+            color: #aaaaaa;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+        }
+
+        /* Tombol Link */
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-btn {
+            background: rgba(255, 255, 255, 0.08);
+            text-decoration: none;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Efek Hover Tombol */
+        .link-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px); /* Naik dikit pas di hover */
+            border-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="particles-js"></div>
+
+    <div class="container">
+        <img src="/WhatsApp Image 2025-12-05 at 17.47.42_6bedf8dc.jpg" alt="Profile" class="profile-img">
+        
+        <h1>Bang Vincent</h1>
+        <p>Gamer</p>
+
+        <div class="links">
+            <a href="https://www.youtube.com/@bangcentt" class="link-btn" target="_blank">YouTube Channel</a>
+            <a href="https://discord.gg/Yf8C3uRqmZ" class="link-btn" target="_blank">Discord Community</a>
+            <a href="https://saweria.co/BangCENTTTTTT" class="link-btn" target="_blank">Saweria / Traktir</a>
+            <!-- <a href="#" class="link-btn">📸 Instagram</a> -->
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": {
+                    "value": 60, /* Jumlah partikel jangan kebanyakan */
+                    "density": {
+                        "enable": true,
+                        "value_area": 800
+                    }
+                },
+                "color": {
+                    "value": "#ffffff" /* Warna partikel putih */
+                },
+                "shape": {
+                    "type": "circle",
+                },
+                "opacity": {
+                    "value": 0.3, /* Transparansi rendah biar subtle */
+                    "random": false,
+                },
+                "size": {
+                    "value": 3, /* Ukuran kecil */
+                    "random": true,
+                },
+                "line_linked": {
+                    "enable": true,
+                    "distance": 150,
+                    "color": "#ffffff",
+                    "opacity": 0.2, /* Garis penghubung tipis banget */
+                    "width": 1
+                },
+                "move": {
+                    "enable": true,
+                    "speed": 2, /* KECEPATAN: 2 itu lambat & santai */
+                    "direction": "none",
+                    "random": false,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false,
+                }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": {
+                    "onhover": {
+                        "enable": true,
+                        "mode": "grab" /* Efek saat mouse lewat: nyambung garis */
+                    },
+                    "onclick": {
+                        "enable": true,
+                        "mode": "push"
+                    },
+                    "resize": true
+                },
+                "modes": {
+                    "grab": {
+                        "distance": 140,
+                        "line_linked": {
+                            "opacity": 1
+                        }
+                    }
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
+</body>
+</html>
